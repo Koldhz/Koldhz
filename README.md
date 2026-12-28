@@ -92,6 +92,10 @@ suporte N2/N3, automação e integrações entre sistemas.
 
 ## Projetos e automação
 
+**[MK Gerência](https://github.com/Koldhz/MK-Gerencia)** — painel web gratuito e independente para pequenos provedores com MikroTik: PPPoE, DHCP, histórico, alertas e backup. *(em homologação)*
+
+[![MK Gerência](https://img.shields.io/badge/MK_Ger%C3%AAncia-Ver_projeto-293239?style=flat&logo=mikrotik&logoColor=white)](https://github.com/Koldhz/MK-Gerencia)
+
 - Painéis, aplicativos e ferramentas internas para suporte, gestão e comunicação corporativa
 - Integrações por APIs e webhooks, incluindo notificações de chamados no Microsoft Teams
 - Aplicações mobile e desktop e planilhas automatizadas em VBA

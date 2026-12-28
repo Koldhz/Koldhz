@@ -58,6 +58,7 @@ suporte N2/N3, automação e integrações entre sistemas.
 ![SLA](https://img.shields.io/badge/SLA-2EA043?style=flat)
 ![Hardening](https://img.shields.io/badge/Hardening-DA3633?style=flat)
 ![Vulnerabilidades](https://img.shields.io/badge/An%C3%A1lise_de_vulnerabilidades-DA3633?style=flat)
+![Backup](https://img.shields.io/badge/Backup_e_recupera%C3%A7%C3%A3o-1F6FEB?style=flat)
 
 **Automação e ferramentas**
 
@@ -75,13 +76,16 @@ suporte N2/N3, automação e integrações entre sistemas.
 ![React](https://img.shields.io/badge/React-087EA4?style=flat&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat&logo=express&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-3BABC3?style=flat&logo=flask&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-1F6FEB?style=flat)
 
 ---

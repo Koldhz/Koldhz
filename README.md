@@ -4,9 +4,10 @@
 
 ### Infraestrutura de TI · Redes e Segurança · Suporte N2/N3 · Automação
 
-Infraestrutura, redes e telecomunicações há mais de 6 anos.<br>
-Redes, servidores, firewalls, Microsoft 365, virtualização, monitoramento,<br>
-suporte N2/N3, automação e integrações entre sistemas.
+Infraestrutura, redes e telecomunicações há mais de 6 anos, em provedores<br>
+e ambientes corporativos: operação de redes e servidores, firewalls,<br>
+Microsoft 365, virtualização, monitoramento, incidentes N2/N3 e automação.<br>
+Experiência prática com validação de rotas (RPKI) e DNS recursivo em provedor.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/devigorrocha)
 [![E-mail](https://img.shields.io/badge/E--mail-ti.igorrocha%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ti.igorrocha@gmail.com)
@@ -24,12 +25,10 @@ suporte N2/N3, automação e integrações entre sistemas.
 ![pfSense](https://img.shields.io/badge/pfSense-1F6FEB?style=flat&logo=pfsense&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat&logo=windows&logoColor=white)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-1F6FEB?style=flat)
 ![DNS](https://img.shields.io/badge/DNS-2EA043?style=flat)
+![RPKI](https://img.shields.io/badge/RPKI-8957E5?style=flat)
 ![DHCP](https://img.shields.io/badge/DHCP-8957E5?style=flat)
-![NAT](https://img.shields.io/badge/NAT-D29922?style=flat)
 ![VLAN](https://img.shields.io/badge/VLAN-1F6FEB?style=flat)
-![Subnetting](https://img.shields.io/badge/Subnetting-2EA043?style=flat)
 ![Switching](https://img.shields.io/badge/Switching-8957E5?style=flat)
 ![Roteamento](https://img.shields.io/badge/Roteamento-D29922?style=flat)
 ![VPN](https://img.shields.io/badge/VPN-1F6FEB?style=flat)
@@ -41,8 +40,6 @@ suporte N2/N3, automação e integrações entre sistemas.
 
 ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=flat&logo=microsoft365&logoColor=white)
 ![Exchange Online](https://img.shields.io/badge/Exchange_Online-0078D4?style=flat&logo=microsoftoutlook&logoColor=white)
-![Teams](https://img.shields.io/badge/Teams-6264A7?style=flat&logo=microsoftteams&logoColor=white)
-![SharePoint](https://img.shields.io/badge/SharePoint-038387?style=flat&logo=microsoftsharepoint&logoColor=white)
 ![Entra ID](https://img.shields.io/badge/Entra_ID-0078D4?style=flat)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat)
 ![TOTVS Protheus](https://img.shields.io/badge/TOTVS_Protheus-00A651?style=flat)
@@ -60,50 +57,36 @@ suporte N2/N3, automação e integrações entre sistemas.
 ![Vulnerabilidades](https://img.shields.io/badge/An%C3%A1lise_de_vulnerabilidades-DA3633?style=flat)
 ![Backup](https://img.shields.io/badge/Backup_e_recupera%C3%A7%C3%A3o-1F6FEB?style=flat)
 
-**Automação e ferramentas**
+**Automação corporativa**
 
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
 ![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat&logo=microsoftpowerautomate&logoColor=white)
-![VBA](https://img.shields.io/badge/VBA-217346?style=flat)
 ![Microsoft Graph API](https://img.shields.io/badge/Microsoft_Graph_API-0078D4?style=flat)
 
-**Desenvolvimento assistido por IA** *(linguagens e tecnologias que já usei em projetos)*
+**Automação e desenvolvimento aplicado**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-087EA4?style=flat&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-3BABC3?style=flat&logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-1F6FEB?style=flat)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ---
 
 ## Projetos e automação
 
-**[MK Gerência](https://github.com/Koldhz/MK-Gerencia)** — painel web gratuito e independente para pequenos provedores com MikroTik: PPPoE, DHCP, histórico, alertas e backup. *(em homologação)*
+**[MK Gerência](https://github.com/Koldhz/MK-Gerencia)** — painel auto-hospedado para operação de pequenos provedores com MikroTik: clientes e planos PPPoE, DHCP, histórico de conexões, diagnóstico, alertas e backup cifrado. Demonstração com dados fictícios, documentação de instalação e testes incluídos.
 
 [![MK Gerência](https://img.shields.io/badge/MK_Ger%C3%AAncia-Ver_projeto-293239?style=flat&logo=mikrotik&logoColor=white)](https://github.com/Koldhz/MK-Gerencia)
 
-**[NexoIT](https://github.com/Koldhz/NexoIT)** — painel auto-hospedado para inventário, rotinas e backups de TI.
+**[NexoIT](https://github.com/Koldhz/NexoIT)** — painel auto-hospedado para inventário de equipamentos e licenças, manutenções, rotinas e backups de TI, com implantação em VM, HTTPS e segundo fator.
 
 [![NexoIT](https://img.shields.io/badge/NexoIT-Ver_projeto-293239?style=flat)](https://github.com/Koldhz/NexoIT)
 
-- Painéis, aplicativos e ferramentas internas para suporte, gestão e comunicação corporativa
+- Ferramentas internas para suporte, gestão e comunicação corporativa
 - Integrações por APIs e webhooks, incluindo notificações de chamados no Microsoft Teams
-- Aplicações mobile e desktop e planilhas automatizadas em VBA
 - Infraestrutura própria em Proxmox, com sites, monitoramento e serviços de rede em operação
 
 ## Formação

@@ -77,6 +77,7 @@ suporte N2/N3, automação e integrações entre sistemas.
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat&logo=express&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-3BABC3?style=flat&logo=flask&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
@@ -95,6 +96,10 @@ suporte N2/N3, automação e integrações entre sistemas.
 **[MK Gerência](https://github.com/Koldhz/MK-Gerencia)** — painel web gratuito e independente para pequenos provedores com MikroTik: PPPoE, DHCP, histórico, alertas e backup. *(em homologação)*
 
 [![MK Gerência](https://img.shields.io/badge/MK_Ger%C3%AAncia-Ver_projeto-293239?style=flat&logo=mikrotik&logoColor=white)](https://github.com/Koldhz/MK-Gerencia)
+
+**[NexoIT](https://github.com/Koldhz/NexoIT)** — painel auto-hospedado para inventário, rotinas e backups de TI.
+
+[![NexoIT](https://img.shields.io/badge/NexoIT-Ver_projeto-293239?style=flat)](https://github.com/Koldhz/NexoIT)
 
 - Painéis, aplicativos e ferramentas internas para suporte, gestão e comunicação corporativa
 - Integrações por APIs e webhooks, incluindo notificações de chamados no Microsoft Teams

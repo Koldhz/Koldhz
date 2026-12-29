@@ -6,8 +6,7 @@
 
 Infraestrutura, redes e telecomunicações há mais de 6 anos, em provedores<br>
 e ambientes corporativos: operação de redes e servidores, firewalls,<br>
-Microsoft 365, virtualização, monitoramento, incidentes N2/N3 e automação.<br>
-Experiência prática com validação de rotas (RPKI) e DNS recursivo em provedor.
+Microsoft 365, virtualização, monitoramento, incidentes N2/N3 e automação.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/devigorrocha)
 [![E-mail](https://img.shields.io/badge/E--mail-ti.igorrocha%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ti.igorrocha@gmail.com)
@@ -26,7 +25,6 @@ Experiência prática com validação de rotas (RPKI) e DNS recursivo em provedo
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat&logo=windows&logoColor=white)
 ![DNS](https://img.shields.io/badge/DNS-2EA043?style=flat)
-![RPKI](https://img.shields.io/badge/RPKI-8957E5?style=flat)
 ![DHCP](https://img.shields.io/badge/DHCP-8957E5?style=flat)
 ![VLAN](https://img.shields.io/badge/VLAN-1F6FEB?style=flat)
 ![Switching](https://img.shields.io/badge/Switching-8957E5?style=flat)
